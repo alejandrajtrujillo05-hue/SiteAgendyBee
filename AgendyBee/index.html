@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AgendyBee – Gestiona tus citas como una colmena 🐝</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <!-- PANTALLA DE CARGA -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="bee-icon">🐝</div>
+            <h1 class="loading-title">AgendyBee</h1>
+            <p class="loading-subtitle">Conecta tu negocio con tus clientes, como una colmena</p>
+            <div class="loading-bar"></div>
+        </div>
+    </div>
+
+    <!-- CONTENIDO PRINCIPAL (oculto inicialmente) -->
+    <div id="main-content" class="main-content hidden">
+        <header class="header">
+            <div class="container">
+                <nav class="nav" aria-label="Menú principal">
+                    <div class="logo" aria-label="Logotipo de AgendyBee">Agendy<span>Bee</span> 🐝</div>
+                    <ul class="nav-links" role="list">
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#beneficios">Beneficios</a></li>
+                        <li><a href="#planes">Planes</a></li>
+                        <li><button class="btn-outline" id="btnLogin">Iniciar sesión</button></li>
+                        <li><button class="btn-primary" id="btnRegistro">Registrarse</button></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main id="inicio">
+            <!-- Hero -->
+            <section class="hero">
+                <div class="container hero-content">
+                    <article class="hero-text">
+                        <h1>AgendyBee: Gestiona tus citas <span>como una colmena</span> 🐝</h1>
+                        <p>Una plataforma SaaS que conecta negocios y clientes con transparencia y eficiencia, automatizando agendas y recordatorios. Disponible 24/7.</p>
+                        <div class="hero-buttons">
+                            <button class="btn-primary" id="btnComenzar">Comenzar gratis ahora</button>
+                            <button class="btn-secondary" id="btnVerFunciona">Ver cómo funciona</button>
+                        </div>
+                    </article>
+                    <figure class="hero-image">
+                        <img src="https://placehold.co/500x400/fef3c7/f59e0b?text=AgendyBee+🐝" alt="Ilustración de gestión de citas con AgendyBee">
+                    </figure>
+                </div>
+            </section>
+
+            <!-- Problema -->
+            <section class="section problema" aria-labelledby="problema-title">
+                <div class="container">
+                    <h2 id="problema-title">¿Tu negocio aún gestiona las citas con papel y WhatsApp?</h2>
+                    <p>Sabemos que los pequeños y medianos negocios enfrentan estos retos diarios:</p>
+                    <ul class="problemas-list" role="list">
+                        <li><strong>Dobles reservas</strong> </li>
+                        <li><strong>Pérdida de información</strong></li>
+                        <li><strong>Clientes que no asisten</strong></li>
+                        <li><strong>Proceso tedioso para el cliente</strong></li>
+                        <li><strong>Falta de confianza:</strong></li>
+                        <li><strong>Pagos desordenados:</strong></li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Solución -->
+            <section class="section solucion" aria-labelledby="solucion-title" style="background-color:#fef3c7;">
+                <div class="container">
+                    <h2 id="solucion-title">AgendyBee: la solución SaaS que tu negocio necesita</h2>
+                    <p>Automatiza tu agenda, pagos y recordatorios para maximizar productividad y confianza, dejando que tus clientes agenden 24/7.</p>
+                    <ul class="solucion-list" role="list">
+                        <li><strong>Gestión centralizada y en tiempo real</strong> que elimina dobles reservas y errores.</li>
+                        <li><strong>Notificaciones automáticas</strong> para reducir la tasa de no-shows en mayor proporción.</li>
+                        <li><strong>Pagos con señas anticipadas</strong> para asegurar ingresos y minimizar pérdidas.</li>
+                        <li><strong>Categorización por rubro</strong> para que nuevos clientes te encuentren fácilmente.</li>
+                    </ul>
+                    <button class="btn-primary" id="btnRegistroSolucion">Empieza gratis hoy</button>
+                </div>
+            </section>
+
+            <!-- Beneficios para negocios y clientes (con despliegue accordion) -->
+            <section id="beneficios" class="section beneficios" aria-labelledby="beneficios-title">
+                <div class="container">
+                    <h2 id="beneficios-title">Beneficios claros para negocios y clientes</h2>
+                    <p class="section-subtitle">Haz clic en cada beneficio para ver más detalles</p>
+                    
+                    <div class="beneficios-flex">
+                        <!-- Beneficios para negocios -->
+                        <div class="beneficios-negocio" aria-labelledby="beneficios-negocio-title">
+                            <h3 id="beneficios-negocio-title">📊 Para negocios</h3>
+                            <div class="accordion-container">
+                                <div class="accordion-item">
+                                    <div class="accordion-header">
+                                        <span class="accordion-icon">📅</span>
+                                        <span>Adiós a las dobles reservas</span>
+                                        <span class="accordion-arrow">▼</span>
+                                    </div>
+                                    <div class="accordion-content">
+                                        <p>Sistema centralizado en tiempo real que evita que dos clientes agenden el mismo horario. Nunca más conflictos de agenda.</p>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <div class="accordion-header">
+                                        <span class="accordion-icon">💰</span>
+                                        <span>Reduce los no-shows</span>
+                                        <span class="accordion-arrow">▼</span>
+                                    </div>
+                                    <div class="accordion-content">
+                                        <p>Recordatorios automáticos por email y WhatsApp + opción de señas anticipadas. Disminuye hasta un 80% las citas no asistidas.</p>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <div class="accordion-header">
+                                        <span class="accordion-icon">⏱️</span>
+                                        <span>Ahorra tiempo administrativo</span>
+                                        <span class="accordion-arrow">▼</span>
+                                    </div>
+                                    <div class="accordion-content">
+                                        <p>Tus clientes agendan solos las 24/7. Olvídate de atender llamadas para agendar citas. Dedícate a lo que importa.</p>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <div class="accordion-header">
+                                        <span class="accordion-icon">📊</span>
+                                        <span>Reportes financieros</span>
+                                        <span class="accordion-arrow">▼</span>
+                                    </div>
+                                    <div class="accordion-content">
+                                        <p>Visualiza tus ingresos por servicio, por empleado y por período. Toma decisiones basadas en datos reales.</p>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <div class="accordion-header">
+                                        <span class="accordion-icon">🔔</span>
+                                        <span>Notificaciones automáticas</span>
+                                        <span class="accordion-arrow">▼</span>
+                                    </div>
+                                    <div class="accordion-content">
+                                        <p>Recordatorios 24h y 1h antes por email o WhatsApp. Confirmaciones instantáneas de cada reserva.</p>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <div class="accordion-header">
+                                        <span class="accordion-icon">🏷️</span>
+                                        <span>Categoriza tu negocio</span>
+                                        <span class="accordion-arrow">▼</span>
+                                    </div>
+                                    <div class="accordion-content">
+                                        <p>Los clientes te encuentran fácilmente por rubro, subcategorías y etiquetas. Mejora tu visibilidad.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Beneficios para clientes -->
+                        <div class="beneficios-cliente" aria-labelledby="beneficios-cliente-title">
+                            <h3 id="beneficios-cliente-title">👤 Para clientes</h3>
+                            <div class="accordion-container">
+                                <div class="accordion-item">
+                                    <div class="accordion-header">
+                                        <span class="accordion-icon">📱</span>
+                                        <span>Agenda 24/7</span>
+                                        <span class="accordion-arrow">▼</span>
+                                    </div>
+                                    <div class="accordion-content">
+                                        <p>Reserva tu cita a cualquier hora del día, incluso cuando el negocio está cerrado. Sin llamadas ni esperas.</p>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <div class="accordion-header">
+                                        <span class="accordion-icon">🔄</span>
+                                        <span>Reprograma o cancela en segundos</span>
+                                        <span class="accordion-arrow">▼</span>
+                                    </div>
+                                    <div class="accordion-content">
+                                        <p>Cambios de última hora sin necesidad de llamar. Todo desde tu panel de usuario, rápido y sencillo.</p>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <div class="accordion-header">
+                                        <span class="accordion-icon">✅</span>
+                                        <span>Comprobantes digitales</span>
+                                        <span class="accordion-arrow">▼</span>
+                                    </div>
+                                    <div class="accordion-content">
+                                        <p>Recibe confirmación inmediata con código único de reserva. Tranquilidad y seguridad para ti.</p>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <div class="accordion-header">
+                                        <span class="accordion-icon">🔔</span>
+                                        <span>Recordatorios para no olvidar</span>
+                                        <span class="accordion-arrow">▼</span>
+                                    </div>
+                                    <div class="accordion-content">
+                                        <p>Te avisamos 24h y 1h antes de tu cita por email o WhatsApp. Nunca más se te pasará una cita.</p>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <div class="accordion-header">
+                                        <span class="accordion-icon">💳</span>
+                                        <span>Paga con anticipo</span>
+                                        <span class="accordion-arrow">▼</span>
+                                    </div>
+                                    <div class="accordion-content">
+                                        <p>Señas anticipadas para asegurar tu turno en servicios de alta demanda. Mayor garantía para ti y el negocio.</p>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <div class="accordion-header">
+                                        <span class="accordion-icon">🏪</span>
+                                        <span>Un solo registro para todos</span>
+                                        <span class="accordion-arrow">▼</span>
+                                    </div>
+                                    <div class="accordion-content">
+                                        <p>Una sola cuenta para agendar en cualquier negocio de AgendyBee. Sin registrarte cada vez.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Cómo funciona -->
+            <section class="section como-funciona" aria-labelledby="como-funciona-title">
+                <div class="container">
+                    <h2 id="como-funciona-title">¿Cómo funciona AgendyBee?</h2>
+                    <ol class="pasos-list" role="list">
+                        <li><strong>Regístrate:</strong> Crea tu cuenta como negocio o cliente, es gratis y rápido.</li>
+                        <li><strong>Configura tu negocio:</strong> (Solo negocios) Define horarios, servicios y empleados.</li>
+                        <li><strong>Agendamiento:</strong> Los clientes ven disponibilidad en tiempo real y reservan.</li>
+                        <li><strong>Recibe reservas y pagos:</strong> El sistema envía recordatorios y procesa pagos anticipados.</li>
+                    </ol>
+                    <button class="btn-primary" id="btnComenzarFuncion">Comenzar ahora</button>
+                </div>
+            </section>
+
+            <!-- Planes -->
+            <section id="planes" class="section planes" style="background:#f9fafb;">
+                <div class="container">
+                    <h2 id="planes-title">Planes para todos los negocios</h2>
+                    <p>Elige el plan que mejor se adapta a tus necesidades y crece con AgendyBee.</p>
+                    <div class="planes-grid" role="list">
+                        <article class="plan-card" role="listitem">
+                            <h3>Básico</h3>
+                            <p class="precio" aria-live="polite">Gratis <span>/ siempre</span></p>
+                            <ul>
+                                <li>✓ 50 citas por mes</li>
+                                <li>✓ 1 empleado</li>
+                                <li>✓ Recordatorios por email</li>
+                                <li>✓ Reportes básicos</li>
+                            </ul>
+                            <button class="btn-primary plan-btn" data-plan="Básico">Elegir plan</button>
+                        </article>
+                        <article class="plan-card plan-popular" role="listitem">
+                            <div class="badge">MÁS POPULAR</div>
+                            <h3>Pro</h3>
+                            <p class="precio" aria-live="polite">$19 <span>/ mes</span></p>
+                            <ul>
+                                <li>✓ Citas ilimitadas</li>
+                                <li>✓ Hasta 5 empleados</li>
+                                <li>✓ Email + WhatsApp</li>
+                                <li>✓ Pagos con seña</li>
+                                <li>✓ Reportes avanzados</li>
+                            </ul>
+                            <button class="btn-primary plan-btn" data-plan="Pro">Elegir plan</button>
+                        </article>
+                        <article class="plan-card" role="listitem">
+                            <h3>Empresarial</h3>
+                            <p class="precio" aria-live="polite">$49 <span>/ mes</span></p>
+                            <ul>
+                                <li>✓ Citas ilimitadas</li>
+                                <li>✓ Empleados ilimitados</li>
+                                <li>✓ Prioridad en soporte</li>
+                                <li>✓ API próximamente</li>
+                                <li>✓ Categorías personalizadas</li>
+                            </ul>
+                            <button class="btn-primary plan-btn" data-plan="Empresarial">Elegir plan</button>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CTA Final -->
+            <section class="section cta-final">
+                <div class="container">
+                    <h2>Únete a la colmena 🐝</h2>
+                    <p>Empieza hoy a gestionar tus citas fácil, rápido y confiable con AgendyBee.</p>
+                    <button class="btn-primary" id="btnRegistroFinal">Registrarme gratis</button>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer" role="contentinfo">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-logo">AgendyBee 🐝</div>
+                    <nav class="footer-nav">
+                        <ul role="list">
+                            <li><a href="#inicio">Inicio</a></li>
+                            <li><a href="#beneficios">Beneficios</a></li>
+                            <li><a href="#planes">Planes</a></li>
+                            <li><a href="#">Contacto</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="footer-bottom">
+                    <p>© 2026 AgendyBee - Proyecto académico de Sistemas de Información II</p>
+                    <p style="margin-top: 10px;">📧 contacto@agendybee.com | 📱 +58 424-831-4612</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
